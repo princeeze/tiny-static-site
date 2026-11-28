@@ -2,7 +2,7 @@
 
 Minimal Vite site for testing Savvie static → DeWEB deploy.
 
-## Build
+## Builder
 
 ```bash
 pnpm install
