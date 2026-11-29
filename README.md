@@ -10,3 +10,5 @@ pnpm build
 ```
 
 Output: `dist/` (set Savvie publish directory to `dist`).
+
+<!-- autodeploy-check 2026-11-29T15:21Z -->
