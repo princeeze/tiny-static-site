@@ -20,3 +20,4 @@ Output: `dist/` (set Savvie publish directory to `dist`).
 <!-- e2e 2026-12-05T03:53:52Z -->
 
 <!-- tapehost allowlist smoke 2026-12-05T05:03:04Z -->
+<!-- smoke funded operator 2026-12-05T05:11:03Z -->
